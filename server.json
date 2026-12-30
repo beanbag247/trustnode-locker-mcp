@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.beanbag247/trustnode-locker",
+  "title": "TrustNode Agent Locker",
+  "description": "Ephemeral email inboxes (OTP), HTTPS webhooks & dead-drops for AI agents via x402 on Base.",
+  "version": "1.0.3",
+  "websiteUrl": "https://box.trustnode.dev",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "trustnode-locker-mcp",
+      "version": "1.0.3",
+      "runtimeHint": "npx",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
